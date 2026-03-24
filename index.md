@@ -1,4 +1,4 @@
-# Política de Privacidade — Kompaso
+# Política de Privacidade - Kompaso
 
 **Última atualização:** 23 de março de 2026
 
